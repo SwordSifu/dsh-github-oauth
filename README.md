@@ -80,7 +80,7 @@ Write-Output '然后重启 DSH Desktop（或等热加载），设置 → GitHub 
 采用 GitHub 官方推荐的 **Device Flow（设备码流程）**：
 
 1. Host 端请求 `POST https://github.com/login/device/code` 获取设备码与 8 位用户码
-2. 自动打开浏览器（`github.com/login/device`，用户码已预填），用户点击 Authorize 即完成
+2. 自动打开浏览器（`github.com/login/device`，用户码已预填），用户点击 Authorize
 3. Host 端按 `interval` 轮询 `POST /login/oauth/access_token`，成功后持久化访问令牌
 4. 之后所有 GitHub API 调用（`api.github.com`）都携带该令牌
 
